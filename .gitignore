@@ -1,0 +1,5 @@
+key.key
+passwords.txt
+.venv/
+__pycache__/
+.idea
